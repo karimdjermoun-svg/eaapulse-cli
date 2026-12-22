@@ -1,0 +1,33 @@
+name: "EAAPulse WCAG 2.2 & EAA Pre-Audit"
+description: "Run a read-only WCAG 2.2 AA & EU EAA technical pre-audit regression check on any deployed URL (not legal certification)."
+author: "EAAPulse"
+branding:
+  icon: "check-circle"
+  color: "blue"
+inputs:
+  url:
+    description: "Public URL to scan (e.g. https://your-app.vercel.app)"
+    required: true
+  strict:
+    description: "Fail the workflow if any critical or serious issues are detected ('true' or 'false')"
+    required: false
+    default: "true"
+  max-critical:
+    description: "Maximum allowed critical issues before failing"
+    required: false
+    default: "0"
+  min-score:
+    description: "Minimum required score (0-100)"
+    required: false
+    default: "0"
+runs:
+  using: "composite"
+  steps:
+    - name: Run eaapulse-check
+      shell: bash
+      run: |
+        ARGS="--max-critical ${{ inputs.max-critical }} --min-score ${{ inputs.min-score }} --ref github-action"
+        if [ "${{ inputs.strict }}" = "true" ]; then
+          ARGS="--strict $ARGS"
+        fi
+        node "${{ github.action_path }}/bin/eaapulse-check.mjs" "${{ inputs.url }}" $ARGS

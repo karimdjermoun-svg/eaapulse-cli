@@ -1,0 +1,39 @@
+{
+  "name": "eaapulse-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI & GitHub Action for automated WCAG 2.2 AA & EU EAA technical pre-audits via EAAPulse (not legal certification).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "eaapulse-cli": "./bin/eaapulse-check.mjs",
+    "eaapulse-check": "./bin/eaapulse-check.mjs"
+  },
+  "files": [
+    "bin/eaapulse-check.mjs",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "wcag",
+    "wcag-2.2",
+    "eaa",
+    "european-accessibility-act",
+    "accessibility",
+    "a11y",
+    "github-action",
+    "cli",
+    "eaapulse"
+  ],
+  "homepage": "https://eaapulse.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karimdjermoun-svg/eaapulse-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/karimdjermoun-svg/eaapulse-cli/issues"
+  }
+}
