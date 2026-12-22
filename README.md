@@ -24,5 +24,13 @@ npx -y eaapulse-cli https://example.com --strict --max-critical 0
 - `1`: Accessibility regression threshold exceeded
 - `2`: Usage, network, or upstream API error
 
+## Live Research & Free Browser Tools
+
+- **2026 Primary Research:** [EU E-Commerce EAA Readiness Index](https://eaapulse.com/benchmarks/eu-ecommerce-eaa-index) — Across 52 reachable EU e-commerce storefronts, average technical score is **73.4/100**, **28.8%** have missing image alt text, and only **40.4%** link an accessibility statement.
+- **Free Browser Utilities:**
+  - [EAA Applicability Checker](https://eaapulse.com/tools/eaa-applicability) — Check EU Accessibility Act scope, microenterprise exemptions, and national enforcement timelines.
+  - [WCAG 2.2 Contrast Audit](https://eaapulse.com/tools/wcag-contrast-audit) — Verify AA/AAA foreground-background contrast ratios for text and UI components.
+- **Live Keyless Scanner:** [eaapulse.com](https://eaapulse.com) — Instant WCAG 2.2 AA & EAA technical pre-audit for any public URL.
+
 ## License
 MIT
