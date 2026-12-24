@@ -1,5 +1,12 @@
 # eaapulse-cli
 
+<!-- live-badge-marketplace-mesh -->
+[![EAAPulse Live Trust Badge](https://eaapulse.com/badge/eaapulse.com.svg)](https://eaapulse.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-EAAPulse%20WCAG%2FEAA%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit)
+
+> **Embed your own live badge:** [Generate a free SVG trust badge at eaapulse.com/badges](https://eaapulse.com/badges) · **CI/CD Gate:** [Install from GitHub Marketplace](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit)
+<!-- /live-badge-marketplace-mesh -->
+
+
 Zero-dependency MIT CLI for automated **WCAG 2.2 Level AA & EU European Accessibility Act (Directive 2019/882)** technical pre-audits via [EAAPulse](https://eaapulse.com).
 
 > **How It Works & Privacy Notice:** This CLI sends the target public URL you pass as an argument to the hosted EAAPulse API (`https://eaapulse.com`) for live scanning. Do not pass private or internal URLs that should not be fetched by a public scanner.
